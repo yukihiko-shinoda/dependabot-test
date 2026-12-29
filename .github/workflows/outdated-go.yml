@@ -1,0 +1,10 @@
+name: Outdated go
+# Exists only to give Dependabot a minor update. A separate file per action keeps the pull requests
+# free of merge conflicts, so that they only fall behind main.
+on: workflow_dispatch
+permissions: {}
+jobs:
+  outdated:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e  # v7.0.0
